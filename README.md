@@ -1,75 +1,74 @@
 # Princípios de Econometria
 
-Livro virtual de estatística e econometria aplicada, com práticas em R, voltado a estudantes de graduação e de extensão.
+Livro digital de **[Marcelo Justus](https://www.marcelojustus.com/)** (Instituto de Economia, Unicamp), escrito em [Quarto](https://quarto.org/) e publicado em HTML. Reúne os conceitos de estatística e de econometria aplicada necessários para a modelagem econométrica, com práticas em R. O conteúdo vai dos princípios da estatística inferencial até os fundamentos do modelo clássico de regressão linear e das variáveis instrumentais.
 
-📖 **Versão online:** <https://marcelojustus.github.io/livro-econometria/>
+Leia o livro em **<https://marcelojustus.github.io/livro-econometria/>**.
 
-> **Nota sobre este repositório.** Este repositório é um *fork* do projeto original de Marcelo Justus ([marcelojustus/livro-econometria](https://github.com/marcelojustus/livro-econometria)). O conteúdo, a autoria intelectual e a responsabilidade docente pertencem ao autor original.
-
----
-
-## Sobre o livro
-
-*Princípios de Econometria* é uma apostila de apoio às disciplinas de graduação (desde 2014) e aos cursos de extensão (desde 2017) do Instituto de Economia da Unicamp. O objetivo é reunir os conceitos fundamentais de estatística aplicados à econometria, "na medida certa": desde os princípios da estatística inferencial até os fundamentos do modelo clássico de regressão linear, sempre com atenção à distinção entre correlação e causalidade.
-
-| | |
-|---|---|
-| **Autor** | Prof. Marcelo Justus, Instituto de Economia, Unicamp |
-| **Versão** | 3.0 |
-| **Publicação** | 30 de maio de 2026 |
-| **Idioma** | Português (Brasil) |
-| **Linguagem das práticas** | R |
-
-O material está em revisão e ampliação contínuas. Erros e sugestões podem ser enviados ao autor por e-mail: mjustus@unicamp.br.
+Versão atual: **3.0**.
 
 ## Conteúdo
 
-### Parte I — A natureza da econometria e dos dados
-1. Introdução
-2. A natureza da econometria
-3. Correlação versus causalidade: o grande desafio da econometria
-4. A natureza dos dados
-5. As quatro perguntas fundamentais da economia aplicada
-6. O papel do econometrista e a ética do trabalho empírico
+| Parte | Capítulos |
+|:--|:--|
+| **I. A natureza da econometria e dos dados** | 1. Introdução · 2. A natureza da econometria · 3. Correlação versus causalidade · 4. A natureza dos dados · 5. As quatro perguntas fundamentais · 6. O papel do econometrista e a ética do trabalho empírico |
+| **II. Fundamentos de estatística para econometria** | 7. Distribuições de probabilidade · 8. Estimação de parâmetros (inclui MQO e máxima verossimilhança) · 9. Teoria assintótica · 10. Inferência estatística |
+| **III. Experimento ideal e fundamentos da regressão** | 11. Experimento ideal · 12. Fundamentos da regressão (inclui especificação de modelos e a prática com microdados da PNAD Contínua) |
+| **IV. Métodos alternativos de estimação** | 13. Estimação de variáveis instrumentais · 14. Econometria de dados em painel: efeitos fixos, efeitos aleatórios e modelos dinâmicos (GMM) |
 
-### Parte II — Fundamentos de Estatística para Econometria
-7. Distribuições de probabilidade na econometria (Normal, Qui-quadrado, *t* de Student e *F* de Fisher-Snedecor)
-8. Estimação de parâmetros de modelos econométricos
-9. Teoria assintótica aplicada à econometria (LGN e TLC)
-10. Inferência estatística aplicada à econometria (testes de hipóteses, valor-p, testes *t* e *F*, diagnósticos dos resíduos e intervalos de confiança)
+Ao final do livro estão a declaração de uso de inteligência artificial generativa, a bibliografia e os episódios do podcast *Formação de Econometristas*.
 
-### Parte III — Experimento ideal e fundamentos da regressão
-11. Experimento ideal (resultados potenciais, ATT, atribuição aleatória, exemplo do Tennessee STAR, exercícios com dados simulados)
-12. Fundamentos da regressão (função de esperança condicional, MQO, erros-padrão robustos, viés de variável omitida, pareamento e escore de propensão)
+## Recursos do livro em HTML
 
-### Parte IV — Análise de regressão com microdados da PNADC
-Prática completa com microdados da PNAD Contínua: descrição dos dados, construção do rendimento-hora, especificações da regressão, heterocedasticidade, erros-padrão robustos e comparação com a biblioteca `survey` (desenho amostral).
+- **Leitura por páginas:** cada capítulo abre em sua própria página, com índice à esquerda e subíndice "Nesta página" à direita, e botões Anterior/Próximo.
+- **Modo de leitura:** esconde os índices e centraliza o texto.
+- **Celular:** o índice fica recolhido no botão "Índice"; o subíndice desliza da direita; arrastar o dedo para os lados troca de página.
+- **Busca no índice:** filtra capítulos e seções pelo título.
+- **Baixar PDF:** gera, pela janela de impressão do navegador, um PDF com o livro inteiro.
+- **Anotações do leitor:** destaques coloridos no texto e desenho sobre a página (caneta, marca-texto, borracha). Ficam salvos no navegador de cada leitor; é possível exportar e importar um backup em `.json`.
+- **Simulador do quincunx de Galton:** embutido no capítulo 7.
 
-### Capítulo 13 — Estimação de variáveis instrumentais
-Viés de variável omitida, estimador de IV, 2SLS, teste de endogeneidade e teste de restrições sobreidentificadoras.
+## Estrutura do repositório
 
-## Pacotes de R utilizados
+```
+.
+├── index.qmd              # documento principal: metadados e ordem dos capítulos
+├── capitulos/             # um .qmd por capítulo, parte ou seção do livro
+├── styles.css             # aparência (cabeçalho, índices, capa, impressão, anotações)
+├── leitura.js             # paginação, modo de leitura, índices e botão de PDF
+├── anotacoes.js           # destaques e desenhos do leitor
+├── referencias.bib        # referências bibliográficas
+├── apa.csl                # estilo de citação APA
+├── apps/                  # simulador do quincunx (cópia legível; o livro usa a versão embutida)
+├── fonts/                 # fonte Bodoni Moda da capa (licença SIL OFL em fonts/LICENSES.txt)
+├── capa.png               # imagem da capa para pré-visualização em buscadores e redes sociais
+├── sitemap.xml            # mapa do site para o Google Search Console
+├── fig1_simulacao_tiros.png
+└── foto-justus.jpg
+```
 
-Os capítulos instalam automaticamente os pacotes que ainda não estiverem disponíveis. Entre os principais:
+## Como renderizar
 
-- `tidyverse` (`ggplot2`, `dplyr`, `tibble`, `tidyr`, `purrr`)
-- `AER`
-- `lmtest`
-- `gridExtra`
-- `survey`
+Requisitos:
 
-## Declaração de uso de inteligência artificial generativa
+- [Quarto](https://quarto.org/docs/get-started/) 1.4 ou superior;
+- R 4.x com o pacote `rmarkdown`.
 
-Conforme declarado pelo autor, os códigos em R foram elaborados com base em exemplos de livros de Estatística e Econometria com R e em adaptações didáticas próprias. Na preparação das práticas computacionais, em especial dos exercícios de simulação, e na revisão gramatical e formal do texto, foi utilizada a ferramenta ChatGPT (OpenAI) como apoio técnico e editorial. A definição dos objetivos didáticos, a seleção dos temas, a construção dos exercícios, a validação dos códigos e a interpretação dos resultados permaneceram sob responsabilidade do autor. A declaração completa está na seção de Apresentação do livro.
+Cada capítulo instala e carrega os pacotes de R que usa (`tidyverse`, `AER`, `lmtest`, `sandwich`, `survey`, `PNADcIBGE`, `wooldridge`, `stargazer`, `gridExtra`, entre outros). No Linux, alguns deles exigem bibliotecas do sistema para compilar.
 
-## Como citar
+```bash
+quarto render index.qmd
+```
 
-> JUSTUS, Marcelo. **Princípios de Econometria**. Versão 3.0. Campinas: Instituto de Economia, Universidade Estadual de Campinas, 2026. Disponível em: <https://marcelojustus.github.io/livro-econometria/>.
+O resultado é um único arquivo `index.html`, com imagens, estilos e scripts embutidos, que pode ser aberto diretamente no navegador ou publicado em qualquer servidor estático.
 
-## Contribuições
+A primeira renderização é demorada: a prática da PNAD Contínua baixa os microdados do IBGE (1º trimestre de 2023).
 
-Correções e sugestões de conteúdo devem ser encaminhadas ao autor (mjustus@unicamp.br) ou ao [repositório original](https://github.com/marcelojustus/livro-econometria).
+## Como contribuir
 
-## Licença
+Correções e sugestões são bem-vindas. Abra uma *issue* neste repositório ou escreva para <mjustus@unicamp.br>.
 
-Este material tem finalidade didática. Para reutilização, consulte as condições de licenciamento no [repositório original](https://github.com/marcelojustus/livro-econometria) ou entre em contato com o autor.
+## Créditos
+
+- **Autor:** [Marcelo Justus](https://www.marcelojustus.com/), Instituto de Economia, Unicamp.
+- **Adaptação dos originais em LaTeX para HTML, diagramação e revisão dos códigos em R:** [Luis Felipe de Souza Rodrigues](https://luisfelipe-rodri.github.io/site.pessoal/).
+- Os agradecimentos completos estão na Apresentação do livro.
